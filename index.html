@@ -141,7 +141,7 @@
     text-transform: uppercase;
     margin-bottom: 40px;
     opacity: 0;
-    animation: fadeUp 1.2s ease forwards 0.3s;
+    animation: fadeUp 0.9s ease forwards 0.1s;
   }
 
   .hero-title {
@@ -153,7 +153,7 @@
     line-height: 1.1;
     margin-bottom: 24px;
     opacity: 0;
-    animation: fadeUp 1.4s ease forwards 0.6s;
+    animation: fadeUp 0.9s ease forwards 0.25s;
   }
 
   .hero-title em {
@@ -170,7 +170,7 @@
     letter-spacing: 0.06em;
     margin-bottom: 80px;
     opacity: 0;
-    animation: fadeUp 1.4s ease forwards 0.9s;
+    animation: fadeUp 0.9s ease forwards 0.4s;
   }
 
   .hero-divider {
@@ -179,7 +179,7 @@
     background: linear-gradient(to bottom, var(--olive-pale), transparent);
     margin: 0 auto 60px;
     opacity: 0;
-    animation: fadeUp 1.4s ease forwards 1.1s;
+    animation: fadeUp 0.9s ease forwards 0.55s;
   }
 
   .hero-cta {
@@ -193,7 +193,7 @@
     padding-bottom: 4px;
     transition: all 0.3s;
     opacity: 0;
-    animation: fadeUp 1.4s ease forwards 1.3s;
+    animation: fadeUp 0.9s ease forwards 0.7s;
   }
 
   .hero-cta:hover {
@@ -201,9 +201,20 @@
     border-color: var(--lichen);
   }
 
+  .img-caption {
+    font-family: 'Cinzel', serif;
+    font-size: 9px;
+    letter-spacing: 0.25em;
+    color: var(--olive-mid);
+    text-transform: uppercase;
+    margin-top: 12px;
+    text-align: center;
+  }
+
   /* SECTION BASE */
   section {
     padding: 120px 0;
+    scroll-margin-top: 110px;
   }
 
   .container {
@@ -615,7 +626,9 @@
 
   /* RESPONSIVE */
   @media (max-width: 900px) {
-    nav { padding: 20px 24px; }
+    nav { padding: 16px 20px; }
+    .nav-brand-group { gap: 14px; }
+    .nav-logo, .nav-portal { font-size: 10px; letter-spacing: 0.15em; }
     .nav-links { display: none; }
     .container, .container-narrow { padding: 0 24px; }
     .two-col, .two-col-reversed { grid-template-columns: 1fr; gap: 48px; }
@@ -640,7 +653,6 @@
     <li><a href="#mandate">Il Mandato</a></li>
     <li><a href="#bones">Le Ossa</a></li>
     <li><a href="#blood">Il Sangue</a></li>
-    <li><a href="#capital">Il Capitale</a></li>
   </ul>
 </nav>
 
@@ -669,13 +681,14 @@
         <div class="section-body">
           <p>The Stella Polare Institute is the institutional response to the custodianship vacuum across the Idas Valley Corridor.</p>
           <p>A historically unified ecological and infrastructural system has become fragmented, leaving critical water, land and heritage assets without responsible governance. We are establishing a permanent institutional endowment to restore and govern this corridor as a single, connected ecological system.</p>
-          <p>This mandate establishes continuous governance for the Idas Valley Corridor, formally designated a Grade I Heritage Site, treating the landscape as a unified system from the Simonsberg headwaters through the historical Helshoogte passage to the valley floor.</p>
+          <p>This mandate establishes continuous governance for the Idas Valley Corridor, part of the Cape Winelands Cultural Landscape, a declared National Heritage Site (SAHRA, 2009), treating the landscape as a unified system from the Simonsberg headwaters through the historical Helshoogte passage to the valley floor.</p>
         </div>
         <p class="maxim">Continuity is not preserved by intention, but through structure.</p>
       </div>
       <div class="col-image fade-in">
         <img src="123.png" style="width:100%;
           height:auto; border-radius:4px;">
+        <p class="img-caption">Artist's reconstruction</p>
       </div>
     </div>
   </div>
@@ -696,7 +709,7 @@
         <p class="section-english">The Bones</p>
         <div class="section-body">
           <p>This landscape is a trans-temporal corridor defined across deep time. Pleistocene-era stone tools and ancient migratory paths establish the earliest structure of passage through the Idas Valley Corridor, routes shaped by gradient, water, and terrain, not by design.</p>
-          <p>These pathways were followed by pastoralist movement in the 6th century and later, under colonial expansion in the 17th, became a staging ground at Nazareth Farm, in Lower Idas Valley, for the difficult journey over (De Hell) constrained by traction, load, and exposure to an untamed landscape toward descent into (De Bangehoek) banhoek, and arrival at Bethlehem. This climb which became, Old Helshoogte Road, a crucial arteries for agricultural expansion. In the late 19th century, John X. Merriman directed the agricultural reconfiguration of the Cape from within this valley  diseased vineyards removed, resistant rootstock planted, the alluvial lands transformed into orchard systems.
+          <p>These pathways were followed by pastoralist movement in the 6th century and later, under colonial expansion in the 17th, became a staging ground at Nazareth Farm, in Lower Idas Valley, for the difficult journey over De Hell, constrained by traction, load, and exposure to an untamed landscape toward descent into De Bangehoek (Banhoek), and arrival at Bethlehem. This climb which became, Old Helshoogte Road, a crucial artery for agricultural expansion. In the late 19th century, John X. Merriman directed the agricultural reconfiguration of the Cape from within this valley  diseased vineyards removed, resistant rootstock planted, the alluvial lands transformed into orchard systems.
 </p>
           <p>These layers did not replace one another. They accumulated. The corridor persists as a continuous system in which movement, water, and production remain aligned to the same underlying conditions.</p>
         </div>
@@ -705,6 +718,7 @@
       <div class="col-image fade-in">
          <img src="Bones.png" style="width:100%;
           height:auto; border-radius:4px;">
+        <p class="img-caption">Artist's reconstruction</p>
         </div>
       </div>
     </div>
@@ -733,6 +747,7 @@
       <div class="col-image">
         <img src="Arteries.png" style="width:100%;
           height:auto; border-radius:4px;">
+        <p class="img-caption">Artist's reconstruction</p>
         </div>
       </div>
     </div>
@@ -762,6 +777,7 @@
       <div class="col-image">
         <img src="Hero.png" style="width:100%;
           height:auto; border-radius:4px;">
+        <p class="img-caption">Artist's reconstruction</p>
         </div>
       </div>
     </div>
@@ -793,86 +809,6 @@
   </div>
 </section>
 
-<!-- IL CAPITALE -->
-<section class="section-capital" id="capital">
-  <div class="container fade-in">
-    <div class="section-label">
-      <div class="section-label-line"></div>
-      <span class="section-label-text">VI — The Capital</span>
-    </div>
-    <h2 class="section-italian">Il Capitale</h2>
-    <p class="section-english">Anchor Contributions</p>
-
-    <div class="container-narrow" style="padding: 0;">
-      <div class="section-body">
-        <p>The Stella Polare Institute is structured to convert capital into permanent institutional form, aligning financial systems with ecological recovery cycles across intergenerational time horizons.</p>
-        <p>Contributions do not fund projects. They capitalise a Locked Principal Endowment. The principal remains intact. Only the yield is deployed, securing continuous stewardship, operational stability, and century-scale system recovery.</p>
-        <p>This is not a campaign. It is the construction of a permanent capital base.</p>
-      </div>
-    </div>
-
-    <div class="capital-tiers">
-      <div class="capital-tier">
-        <div class="tier-range">R 0 — R 10 Million</div>
-        <div class="tier-principal">50%</div>
-        <div class="tier-label">Locked Principal</div>
-        <div class="tier-ops">50% Institutional Formation</div>
-      </div>
-      <div class="capital-tier">
-        <div class="tier-range">R 10 — R 20 Million</div>
-        <div class="tier-principal">70%</div>
-        <div class="tier-label">Locked Principal</div>
-        <div class="tier-ops">30% Institutional Formation</div>
-      </div>
-      <div class="capital-tier">
-        <div class="tier-range">R 20 — R 30 Million</div>
-        <div class="tier-principal">85%</div>
-        <div class="tier-label">Locked Principal</div>
-        <div class="tier-ops">15% Institutional Formation</div>
-      </div>
-      <div class="capital-tier capital-anchor">
-        <div class="tier-range">Above R 30 Million</div>
-        <div class="tier-principal">100%</div>
-        <div class="tier-label">Locked Principal</div>
-        <div class="tier-ops">Anchor Status</div>
-      </div>
-    </div>
-
-    <div class="banking-block">
-      <p class="banking-title">Execute Contribution</p>
-      <div class="banking-grid">
-        <div class="banking-item">
-          <label>Institution</label>
-          <span>Stella Polare Institute NPC</span>
-        </div>
-        <div class="banking-item">
-          <label>Bank</label>
-          <span>First National Bank</span>
-        </div>
-        <div class="banking-item">
-          <label>Account</label>
-          <span>63200985175</span>
-        </div>
-        <div class="banking-item">
-          <label>Branch Code</label>
-          <span>255355</span>
-        </div>
-        <div class="banking-item">
-          <label>Swift Code</label>
-          <span>FIRNZAJJ</span>
-        </div>
-        <div class="banking-item">
-          <label>Reference</label>
-          <span>Endowment</span>
-        </div>
-      </div>
-      <div class="banking-contact">
-        For correspondence regarding anchor contributions: <a href="mailto:anchors@stellapolare.institute">anchors@stellapolare.institute</a>
-      </div>
-    </div>
-
-  </div>
-</section>
 
 <!-- FOOTER -->
 <footer>
