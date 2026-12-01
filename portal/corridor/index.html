@@ -54,7 +54,10 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: linear-gradient(to bottom, rgba(242,237,230,0.97) 0%, rgba(242,237,230,0) 100%);
+    background: rgba(242,237,230,0.97);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(40,40,30,0.08);
   }
 
   .nav-logo {
@@ -553,19 +556,11 @@
     </div>
     <div class="data-rows">
       <div class="data-row">
-        <span class="data-label">National Monument Declaration</span>
-        <span class="data-value">1976 — first protection of an entire rural environment in South Africa</span>
+        <span class="data-label">National Heritage Site</span>
+        <span class="data-value">Declared 2009 — Cape Winelands Cultural Landscape: Idas Valley (SAHRA Gazette 31864, Notice 121 of 13 February 2009)</span>
       </div>
       <div class="data-row">
-        <span class="data-label">Grade I Heritage Resource</span>
-        <span class="data-value">Declared 2004 — Idas Valley, Stellenbosch</span>
-      </div>
-      <div class="data-row">
-        <span class="data-label">Nomination Dossier</span>
-        <span class="data-value">National Heritage Site Nomination — Cape Winelands Cultural Landscape: Idas Valley</span>
-      </div>
-      <div class="data-row">
-        <span class="data-label">Compiled By</span>
+        <span class="data-label">Nomination Dossier Compiled By</span>
         <span class="data-value">Fabio Todeschini & Penny Pretorius</span>
       </div>
       <div class="data-row">
@@ -573,8 +568,12 @@
         <span class="data-value">National Heritage Resources Act, 25 of 1999</span>
       </div>
       <div class="data-row">
+        <span class="data-label">Scope of Declaration</span>
+        <span class="data-value">A schedule of approximately 44 named properties — the declaration does not cover the whole corridor</span>
+      </div>
+      <div class="data-row">
         <span class="data-label">Heritage Authority</span>
-        <span class="data-value">Heritage Western Cape</span>
+        <span class="data-value">SAHRA — South African Heritage Resources Agency</span>
       </div>
       <div class="data-row">
         <span class="data-label">Conservation Management Plan</span>
@@ -624,8 +623,8 @@
         <span class="timeline-content">Idas Valley Dams completed — securing Stellenbosch's seasonal water independence with storage volume four times that of the Jonkershoek Kleinplaas Dam.</span>
       </div>
       <div class="timeline-item">
-        <span class="timeline-era">1976</span>
-        <span class="timeline-content">Twenty-one farms and smallholdings declared a national monument — the first attempt in South Africa to protect an entire rural environment as a unified system.</span>
+        <span class="timeline-era">2009</span>
+        <span class="timeline-content">The Cape Winelands Cultural Landscape, including Idas Valley, is declared a National Heritage Site by SAHRA (Gazette 31864, Notice 121 of 13 February 2009).</span>
       </div>
     </div>
   </div>
@@ -668,12 +667,8 @@
         <p class="score-weight">Weight 25%</p>
       </div>
     </div>
-    <div style="margin-top: 2px; background: var(--deep-slate); border-radius: 0 0 4px 4px; padding: 24px 32px; display: flex; justify-content: space-between; align-items: center;">
-      <span style="font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 0.35em; color: var(--olive-pale); text-transform: uppercase;">Composite Score</span>
-      <span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 300; color: var(--stone);">9.10 — Grade II with Grade I Component</span>
-    </div>
     <div style="margin-top: 16px; padding: 20px 28px; background: var(--white-warm); border-left: 2px solid var(--lichen-pale); border-radius: 0 4px 4px 0;">
-      <p style="font-family: 'Cormorant Garamond', serif; font-size: 15px; font-style: italic; color: var(--slate); line-height: 1.7;">Source: Stellenbosch Municipality Conservation Management Plan, 2005. E01 Idas Valley Core — rated across five value lines in terms of the NCW landscape grading system. Score of 9.10 places the Core Unit above the Grade II threshold (8.5–10), with a formally recognised Grade I component.</p>
+      <p style="font-family: 'Cormorant Garamond', serif; font-size: 15px; font-style: italic; color: var(--slate); line-height: 1.7;">Source: Stellenbosch Municipality Conservation Management Plan, 2005. E01 Idas Valley Core — rated across five value lines in terms of the NCW landscape grading system.</p>
     </div>
   </div>
 
@@ -774,7 +769,7 @@
     <a href="/portal/npc">Legal</a>
     <a href="/portal/moi">MOI</a>
     <a href="/portal/governance">Governance</a>
-    <a href="/portal/endowment structure">Capital →</a>
+    <a href="/portal/endowment-structure">Capital →</a>
   </div>
 </footer>
 
